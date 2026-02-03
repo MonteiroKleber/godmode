@@ -1,0 +1,21 @@
+{
+  "app.title": "GODMODE",
+  "status.agent": "Agente: GODMODE",
+  "status.mode": "Modo: SEM GOVERNANCA",
+  "status.rollback": "Rollback: DESLIGADO",
+  "status.accountability": "Responsabilidade: NENHUMA",
+  "mode.free": "Chat Livre",
+  "mode.demo": "Scripts de Demo",
+  "footer.disclaimer": "Simulacao. Nenhuma acao foi executada.",
+  "input.placeholder": "Digite um comando...",
+  "send": "Enviar",
+  "quick.title": "Atalhos",
+  "log.title": "Execution Log",
+  "demo.select": "Escolha um script",
+  "demo.ceo": "CEO Meltdown",
+  "demo.compliance": "Compliance Nightmare",
+  "demo.ops": "Ops Disaster",
+  "demo.running": "Executando demo...",
+  "demo.stop": "Parar",
+  "clear": "Limpar"
+}

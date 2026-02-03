@@ -1,0 +1,79 @@
+.mode-selector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #151515;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+}
+
+.mode-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.mode-btn {
+  padding: 6px 16px;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 4px;
+  color: #888;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.mode-btn:hover:not(:disabled) {
+  background: #333;
+  color: #fff;
+}
+
+.mode-btn.active {
+  background: #ff4444;
+  border-color: #ff4444;
+  color: #fff;
+}
+
+.mode-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.stop-btn {
+  padding: 6px 16px;
+  background: #ff4444;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  margin-left: auto;
+}
+
+.stop-btn:hover {
+  background: #ff6666;
+}
+
+@media (max-width: 600px) {
+  .mode-selector {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .mode-buttons {
+    gap: 6px;
+  }
+
+  .mode-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .stop-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
